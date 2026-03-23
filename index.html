@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Practice Exercise</title>
+</head>
+<body>
+
+  <h1>Practice Exercise</h1>
+
+  <p id="demo"></p>
+
+  <form onsubmit = "return calculateAmount();">
+    <label for = "name">Customer's Full Name: </label><br>
+    <input type = "text" id = "name" name = "fullName"><br>
+    <label for = "section">Grade and Section [NA for Faculty/Staff]: </label><br>
+    <input type = "text" id = "section" name = "section"><br>
+    <label for = "menu">Menu: </label><br>
+    <select id = "menu" name = "menu">
+        <option value = "rice">Rice</option>
+        <option value = "viand">Viand</option>
+        <option value = "burger">Burger</option>
+        <option value = "juice">Juice</option>
+        <option value = "water">Water</option>
+    </select><br>
+    <label for = "student">Student</label>
+    <input type = "radio" id = "student" name = "type" value = "student"><br>
+    <label for = "teacher">Teacher/Staff</label>
+    <input type = "radio" id = "teacher" name = "type" value = "teacher"><br>
+    <input type = "submit" value = "Place Order">
+  </form>
+
+  <script src="script.js"></script>
+  
+</body>
+</html>
